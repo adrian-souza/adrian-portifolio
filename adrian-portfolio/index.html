@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adrian Souza | Editor de vídeo</title>
+<meta name="description" content="Portfólio de Adrian Souza, editor de vídeo e videomaker. Edição, cor e som para redes sociais, YouTube, comerciais, videoclipes e eventos.">
+<meta property="og:title" content="Adrian Souza | Editor de vídeo">
+<meta property="og:description" content="Edição, cor e som. E filmagem, quando o projeto pede.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a111e">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css?v=5">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="pular" href="#trabalhos">Pular para os trabalhos</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio">Adrian Souza</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><i></i><i></i></button>
+  <nav id="nav" aria-label="Principal">
+    <a href="#trabalhos">Trabalhos</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a class="btn" href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="cena" aria-hidden="true">
+      <canvas class="editado"></canvas>
+      <div class="bruto"><canvas></canvas></div>
+    </div>
+    <div class="agulha" aria-hidden="true"><span>Editado</span><span>Bruto</span></div>
+    <p class="dica" aria-hidden="true"></p>
+    <div class="hero-txt">
+      <h1>Adrian Souza</h1>
+      <p>Sou editor de vídeo. Transformo material bruto em histórias que prendem do primeiro ao último segundo.</p>
+      <div class="acoes">
+        <a class="btn" href="#trabalhos">Ver trabalhos</a>
+        <button class="btn linha" type="button" data-reel><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Showreel</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="trabalhos">
+    <div class="cab" data-a><h2>Trabalhos</h2><p>Uma seleção de projetos. Clique para assistir.</p></div>
+    <div class="lista"></div>
+  </section>
+
+  <section class="sobre" id="sobre">
+    <h2 class="gde" data-p>Oi, eu sou o Adrian. Meu trabalho começa quando a câmera desliga: escolher o melhor take, achar o ritmo e fazer a história funcionar.</h2>
+    <div class="sobre-corpo">
+      <div class="sobre-txt" data-a>
+        <div class="foto" hidden></div>
+        <p>Cuido da edição inteira. Você me manda o material e recebe o vídeo pronto para publicar, no formato de cada plataforma.</p>
+        <p>Também filmo. Quando o projeto precisa de captação, vou para o set já sabendo do que a edição vai precisar.</p>
+        <a class="btn linha" href="#contato">Conversar sobre um projeto</a>
+      </div>
+      <div class="ilha" data-a>
+        <div class="mon" aria-hidden="true">
+          <canvas></canvas>
+          <div class="mon-som"></div>
+          <p class="mon-leg"></p>
+        </div>
+        <div class="tarefas" role="group" aria-label="O que faço na edição"></div>
+        <p class="tarefa-txt"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos">
+    <div class="cab" data-a><h2>O que eu faço</h2><p>Do Reels de 15 segundos ao filme do casamento. Escolha um tipo de projeto.</p></div>
+    <ul class="servicos" data-a></ul>
+  </section>
+
+  <section class="processo">
+    <div class="cab" data-a><h2>Como funciona</h2></div>
+    <ol data-p>
+      <li><b>Conversa</b>Objetivo, estilo, prazo e onde o vídeo vai rodar.</li>
+      <li><b>Material</b>Você envia os arquivos ou combinamos a gravação.</li>
+      <li><b>Edição</b>Você assiste ao primeiro corte e comenta.</li>
+      <li><b>Entrega</b>Cor, som e o formato certo para cada tela.</li>
+    </ol>
+  </section>
+
+  <section class="depo" hidden><div class="cab"><h2>Depoimentos</h2></div><div class="falas"></div></section>
+
+  <section class="contato" id="contato">
+    <div class="cont-lado" data-a>
+      <h2>Tem vídeo para editar? Manda para mim.</h2>
+      <p>Escolha o tipo de projeto, escreva em poucas linhas e a conversa já começa no WhatsApp.</p>
+      <ul class="canais"></ul>
+    </div>
+    <form class="claquete" novalidate data-p>
+      <div class="hastes" aria-hidden="true"><i></i><i></i></div>
+      <div class="campos">
+        <fieldset><legend>O que você precisa?</legend><div class="tipos"></div></fieldset>
+        <label for="b-nome">Seu nome<input id="b-nome" name="nome" autocomplete="name" required></label>
+        <label for="b-ideia">Sobre o projeto<textarea id="b-ideia" name="ideia" rows="2" placeholder="Duração, prazo, referências..."></textarea></label>
+        <div class="envio">
+          <div class="previa" aria-hidden="true"><small>Sua mensagem</small><p></p></div>
+          <button class="btn" type="submit"><span class="zap"></span>Entrar em contato</button>
+          <p class="aviso" role="status"></p>
+        </div>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <canvas class="onda" aria-hidden="true"></canvas>
+  <div class="rod-topo">
+    <p>Edição de vídeo, cor e som.<br>E filmagem, quando o projeto pede.</p>
+    <nav class="rod-nav" aria-label="Rodapé"><a href="#trabalhos">Trabalhos</a><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#contato">Contato</a></nav>
+    <ul class="redes"></ul>
+  </div>
+  <div class="letreiro" aria-hidden="true"></div>
+  <div class="rod-fim"><span>© <span class="ano">2026</span> Adrian Souza</span><a class="subir" href="#inicio">Voltar ao topo<span></span></a></div>
+</footer>
+
+<dialog class="sala" aria-labelledby="sala-t">
+  <div class="tela"></div>
+  <div class="ficha">
+    <div><h2 id="sala-t"></h2><p class="meta"></p></div>
+    <p class="desc"></p>
+    <div class="sala-nav"><button type="button" class="btn linha" data-ir="-1">Anterior</button><button type="button" class="btn linha" data-ir="1">Próximo</button></div>
+  </div>
+  <button type="button" class="fechar" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</dialog>
+
+<noscript><p>Ative o JavaScript para ver os trabalhos.</p></noscript>
+<script src="js/conteudo.js?v=5"></script>
+<script src="js/icones.js?v=5"></script>
+<script src="js/icones3d.js?v=5"></script>
+<script src="js/cenas.js?v=5"></script>
+<script src="js/main.js?v=5"></script>
+</body>
+</html>
