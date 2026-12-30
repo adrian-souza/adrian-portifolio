@@ -86,14 +86,14 @@ window.CONTEUDO = {
       cargo: 'CEO - Marquinho Centro Automotivo'
     },
     {
-      texto: 'Meu trabalho com Adrian há algum tempo e posso dizer que ele é um verdadeiro mestre da edição de vídeo. Sua criatividade e atenção aos detalhes são impressionantes.',
+      texto: 'Meu trabalho com Adrian há algum tempo e posso dizer que ele é um ótimo editor de vídeo. Sua criatividade e atenção aos detalhes são impressionantes.',
       nome: 'Everton Alves',
       cargo: 'Pastor - IEQ Iguatemi'
     },
     {
       texto: 'Ótimo profissional, sempre atento aos detalhes e com uma visão criativa incrível. Recomendo fortemente seus serviços de edição de vídeo.',
-      nome: 'Matheus Fogaça',
-      cargo: 'CEO - Abba Veículos'
+      nome: 'Matheus fogaça',
+      cargo: 'CEO - Helca mkt'
     }
   ]
 };
